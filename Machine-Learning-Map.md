@@ -1,3 +1,8 @@
-https://scikit-learn.org/stable/tutorial/machine_learning_map/
-
 ![ml_map](https://user-images.githubusercontent.com/21250406/73604715-9992ab00-45d8-11ea-82dd-467bf5a927f1.png)
+
+機械学習の分析手法は大きく分類すると下記になります。
+
+分類（classification）とは、機械学習においては、離散的な入力値を、事前に定義された複数のクラスに分類すること</br>
+回帰（regression）とは、機械学習においては、連続する入力値に対する次の値を予測すること</br>
+次元削減（Dimensionality Reduction）とは、情報量を本来よりも減らすことで、本質的なデータ構造（特徴：features）を表現することを指す</br>
+クラスタリング（Clustering）とは異なる性質のものが混ざり合った集団から、互いに似た性質を持つものをある規則・共通項に従って分類・グルーピングする手法</br>
